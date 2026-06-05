@@ -35,33 +35,72 @@ Kombinatorik" — ein System, das zwei Konzeptpfeiler bedient.
 
 - **Death-Tags (MVP):** Glut, Flut, Fall, Fluch, Bestie.
 - **Anker-Orte (MVP):** 5–6 benannte Orte (z. B. Steg, Lichtung, Turm, Hain, Brücke).
-- **Tabelle Tag × Ort = Narbe.** Nicht alle Kombinationen müssen existieren — MVP zielt auf
-  ~8–10 handsignierte, lesbare Narben (nicht alle 30).
-- Jede Narbe trägt **eine Bedrohung + eine Belohnung** beim Lösen.
-  Beispiel — *Aschelichtung* (Glut × Lichtung): Boden entzündet sich → geborgene Glut = seltene Ressource.
-- **"Narbe lösen"** = zum Anker-Ort zurückkehren und dort eine konkrete Quelle **reinigen,
-  bergen oder bezwingen**. Erfolg: Belohnung + Narbe weg. Scheitern: Narbe bleibt/verstärkt sich.
+- **Tabelle Tag × Ort = Narbe.** Nicht alle Kombinationen müssen existieren — der MVP-Slice baut
+  **genau 5 Narben**: eine pro Death-Tag, eine pro Lösungs-Verb, eine pro Ort (siehe §3.1).
+- Jede Narbe trägt **eine Bedrohung + eine dauerhafte Welt-Belohnung** beim Lösen.
+- **Drei verbindliche Design-Regeln pro Narbe:**
+  1. **Eigener Lösungs-Verb-Kern** — die Narbe spielt sich anders als die anderen, nicht nur
+     „geh zu Objekt X und halte Interaktion" mit anderem Theme.
+  2. **Todes-Spiegelung** — das Lösen zwingt den Spieler, *genau die Gefahr zu beherrschen*, an
+     der er gestorben ist (Glut-Tod → Glut-Zonen lesen/nutzen, nicht nur „sieht feurig aus").
+  3. **Vereinheitlichte Belohnung = dauerhafte Welt-Änderung** (Abkürzung, gereinigter Pfad,
+     neuer Rastpunkt, neuer Zugang, NPC-Hilfe, entschärfte Gefahr). Ressourcen / Ein-Run-Boons
+     sind bewusst **aus dem MVP geschnitten** — sie verwässern die Aussage des Slice.
 - **Lebensdauer:** Normale Narben heilen nach N Runs von selbst. Besondere Tode
   (Boss / markante Orte) heilen *nicht* — nur aktiv lösbar.
 
-### 3.1 MVP-Narben-Matrix (erste konkrete Tabelle)
+### 3.1 MVP-Narben-Matrix (5 Narben, je ein Verb)
 
-Tags: Glut, Flut, Fall, Fluch, Bestie · Orte: Steg, Lichtung, Turm, Hain, Brücke.
-10 handsignierte Narben für den ersten Prototyp — jede mit eigenem kleinen Spielproblem,
-nicht nur einem Modifier.
+Tags: Glut, Flut, Fall, Fluch, Bestie · Verben: Bezwingen, Bergen, Reinigen, Führen, Durchqueren ·
+Orte: Brücke, Turm, Hain, Steg, Lichtung. Jede Narbe ist einzigartig in Tag, Verb und Ort
+(lateinisches Quadrat) — maximale Spiel-Vielfalt bei minimalem Content.
 
-| Tag × Ort | Name | Bedrohung | Lösungsziel | Belohnung |
-|---|---|---|---|---|
-| Glut × Lichtung | Aschelichtung | Boden entzündet sich periodisch in Wellen | Brennenden Wurzelstock löschen | Seltene **Glut**-Ressource |
-| Flut × Steg | Flutgang | Steg überflutet, neue Wassergegner | Schleusenstein bergen, Wasser ablassen | Neue Abkürzung freigeschaltet |
-| Fall × Turm | Bruchturm | Plattformen bröckeln, Absturzgefahr | Zerborstene Glocke oben bergen | Höhen-Loot / Aussichts-Segen |
-| Fluch × Hain | Flüsterhain | Verdorbener Hain-Hüter greift an | Hüter bezwingen / reinigen | Ein-Run-Segen des Hüters |
-| Bestie × Brücke | Bestienbrücke | Revier-Bestie blockiert den Übergang | Bestie bezwingen | Dauerhafter Durchgang + Trophäe |
-| Glut × Turm | Schwelturm | Rauch verschleiert Sicht, Feuerfallen | Feuerherd löschen | Glut + klare Sicht |
-| Flut × Hain | Sumpfhain | Boden wird Morast, giftige Sporen | Verstopften Brunnen reinigen | Heilkraut-Ressource |
-| Fall × Brücke | Sturzbrücke | Brücke teils eingestürzt, Lücken | Seilwinde bergen, Brücke richten | Sichere Abkürzung |
-| Fluch × Steg | Bann-Steg | Irrlichter locken in die Tiefe | Bannlaterne bergen | Fluch-Schutz-Charm |
-| Bestie × Lichtung | Nestlichtung | Bestien-Nest spawnt nachrückende Brut | Nest zerstören | Brut-Material |
+Felder pro Narbe: **Death-Tag · Ort · Name · Lösungs-Verb · konkrete Spielsituation ·
+Todes-Spiegelung · dauerhafte Welt-Belohnung · Unruhe-Effekt (solange ungelöst).**
+
+---
+
+**N1 — Bestienbrücke** · Tag: **Bestie** · Ort: **Brücke** · Verb: **Bezwingen**
+- *Spielsituation:* Die Revier-Bestie, die dich riss, hat die Brücke besetzt und blockiert den
+  Übergang. Sie kämpft mit demselben Angriffsmuster wie beim Todesstoß.
+- *Todes-Spiegelung:* Du starbst an ihrem Muster — jetzt musst du genau dieses Muster lesen und
+  kontern, statt es erneut zu fressen.
+- *Welt-Belohnung:* Brücke dauerhaft frei → neuer Zugang zur nächsten Region.
+- *Unruhe ungelöst:* Bestie streift von der Brücke ab und jagt dich als **Verfolger** an Nachbar-Ankern.
+
+**N2 — Bruchturm** · Tag: **Fall** · Ort: **Turm** · Verb: **Bergen**
+- *Spielsituation:* Hoch im Turm, von dem du stürztest, hängt eine zerborstene Glocke. Plattformen
+  bröckeln nach kurzem Stand — du musst hoch, sie bergen und lebend zurück.
+- *Todes-Spiegelung:* Du fielst, weil du brüchige Tritte falsch last — jetzt entscheidet Lesen
+  sicherer Tritte + Timing über Erfolg.
+- *Welt-Belohnung:* Glocke installiert → neuer **sicherer Rastpunkt** am Turm.
+- *Unruhe ungelöst:* Herabfallendes Geröll macht die Pfade um den Turm zur Sturzgefahr (**blockierte Nebenwege**).
+
+**N3 — Flüsterhain** · Tag: **Fluch** · Ort: **Hain** · Verb: **Reinigen**
+- *Spielsituation:* Der Hain ist verflucht; ein Fluch-Druck baut sich auf und tickt. Du musst eine
+  Bann-Stelle **kurze Zeit halten/überleben**, während der Fluch abklingt — und dabei Fluch-freie
+  Zonen nutzen, um nicht überzukochen.
+- *Todes-Spiegelung:* Der Fluch tötete dich über Zeit, weil du ihn ignoriertest — jetzt musst du
+  Fluch-Aufbau aktiv managen, statt ihn zu erleiden.
+- *Welt-Belohnung:* Hain dauerhaft gereinigt → befreiter Hain-NPC **hilft** künftig.
+- *Unruhe ungelöst:* Fluch-Nebel **breitet sich** über den Hain hinaus auf angrenzende Anker aus.
+
+**N4 — Flutgeist-Steg** · Tag: **Flut** · Ort: **Steg** · Verb: **Führen**
+- *Spielsituation:* Ein fragiler Flutgeist (Lichtkugel) muss vom überfluteten Steg zu einem Ablauf
+  geführt werden. Steigende Flut und Strömung reißen ihn weg, wenn du den Rhythmus falsch timst.
+- *Todes-Spiegelung:* Du ertrankst, weil dich die Strömung zog — jetzt musst du Strömung/Flutrhythmus
+  lesen und *nutzen*, um den Geist sicher zu führen.
+- *Welt-Belohnung:* Flut dauerhaft abgelassen → Steg + tieferer Pfad dauerhaft begehbar (**neuer Zugang**).
+- *Unruhe ungelöst:* Flut steigt weiter und überschwemmt angrenzende Tieflagen (**blockierte Nebenwege**).
+
+**N5 — Aschelichtung** · Tag: **Glut** · Ort: **Lichtung** · Verb: **Durchqueren**
+- *Spielsituation:* Die Lichtung ist ein Wellen-Muster aufflammender Glut-Felder. Du musst sie
+  durchqueren und das Ziel erreichen, indem du die sicheren Takte zwischen den Flammen liest — **kein Kampf**.
+- *Todes-Spiegelung:* Die Glut tötete dich, weil du die Zonen nicht last — jetzt ist Lesen der
+  Glut-Wellen die einzige Lösung.
+- *Welt-Belohnung:* Durchquert → Glut erlischt dauerhaft, Lichtung wird **gereinigter Pfad** zu
+  einem zuvor versperrten Bereich.
+- *Unruhe ungelöst:* Glut greift auf trockenes Unterholz über → **Feuer-Hinterhalte** an Nachbar-Ankern.
 
 ### 3.2 Death-Tag-Priorität (deterministisch)
 
@@ -126,11 +165,12 @@ und Unruhe hält Suizid-Farmen unattraktiv.*
 
 Kein finales Spielende — ein konkretes, abschließbares Ziel für den ersten spielbaren Slice:
 
-> **Löse 3 Narben, um den Waldschrein zu reinigen.**
+> **Löse 3 der 5 Narben, um den Waldschrein zu reinigen.**
 
 Der kleinste vollständige Beweis-Pfad darunter:
 *Erzeuge eine Narbe → kehre zurück → löse sie → sichere die Belohnung am Startschrein.*
-Drei solcher Schleifen (an verschiedenen Ankern) reinigen den Waldschrein und schließen den Slice ab.
+Drei solcher Schleifen (an verschiedenen Ankern, verschiedene Verben) reinigen den Waldschrein und
+schließen den Slice ab. Dass der Spieler *welche* 3 selbst wählt, liefert nebenbei erste Run-Varianz.
 
 ## 9. Solo-Risiko-Register
 
